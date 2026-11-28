@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frohe Weihnachten, Lian ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  background:
+    radial-gradient(ellipse at 50% 100%, #245c76 0%, transparent 55%),
+    linear-gradient(180deg, #07132f 0%, #142e58 55%, #214d69 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 18px;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Funkelnde Sterne */
+.star {
+  position: fixed;
+  color: #ffe9a6;
+  animation: twinkle 2s infinite alternate;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.3;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+}
+
+/* Schneeflocken */
+.snow {
+  position: fixed;
+  top: -20px;
+  color: white;
+  pointer-events: none;
+  animation: snowFall linear infinite;
+}
+
+@keyframes snowFall {
+  to {
+    transform: translateY(110vh) translateX(35px) rotate(360deg);
+  }
+}
+
+/* Weihnachtskarte */
+.card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+  padding: 40px 28px;
+  border-radius: 30px;
+  text-align: center;
+  background: linear-gradient(160deg, #fffdf5, #eaf3ff);
+  border: 3px solid #e6c875;
+  box-shadow:
+    0 0 40px rgba(255,220,130,0.3),
+    0 25px 70px rgba(0,0,0,0.5);
+}
+
+/* Überschrift */
+h1 {
+  color: #b52e42;
+  font-size: 2.1rem;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #b58b36;
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+  margin-bottom: 22px;
+}
+
+/* Weihnachtsdekoration */
+.decor {
+  font-size: 2.6rem;
+  margin: 15px 0;
+  letter-spacing: 5px;
+}
+
+.tree {
+  font-size: 4.5rem;
+  margin: 12px 0;
+  filter: drop-shadow(0 5px 12px rgba(255,200,80,0.3));
+}
+
+.divider {
+  color: #c99c39;
+  font-size: 1.6rem;
+  margin: 15px 0 25px;
+}
+
+/* Brief */
+.letter {
+  color: #29364a;
+  font-size: 1.2rem;
+  line-height: 2;
+  text-align: center;
+}
+
+.letter p {
+  margin-bottom: 17px;
+}
+
+.letter .hello {
+  color: #a52c42;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Unterschrift */
+.signature {
+  margin-top: 28px;
+  color: #a52c42;
+  font-size: 1.7rem;
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* Untere Dekoration */
+.bottom {
+  margin-top: 25px;
+  font-size: 2.3rem;
+  letter-spacing: 8px;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 32px 21px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .letter {
+    font-size: 1.08rem;
+    line-height: 1.85;
+  }
+
+  .decor {
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="decor">⭐ 🎅 ⭐</div>
+
+  <h1>Frohe Weihnachten, Lian!</h1>
+
+  <div class="subtitle">
+    FÜR MEINEN KLEINEN BRUDER ❤️
+  </div>
+
+  <div class="tree">🎄</div>
+
+  <div class="divider">✨ ❄️ ✨</div>
+
+  <div class="letter">
+
+    <p class="hello">Hey kleiner Lian! ❤️</p>
+
+    <p>Frohe Weihnachten, kleiner Mann! 🎄</p>
+
+    <p>Du warst dieses Jahr richtig lieb und hast das super gemacht!</p>
+
+    <p>Mit dir kann man so viel lachen, spielen und Quatsch machen.</p>
+
+    <p>Auch wenn du manchmal ein kleiner Wirbelwind bist, bist du ein richtig toller kleiner Bruder! 😄</p>
+
+    <p>Ich hoffe, du bekommst ganz viele tolle Geschenke und kannst dich riesig freuen! 🎁</p>
+
+    <p>Bleib immer so lustig, frech und fröhlich, wie du bist!</p>
+
+    <p>Ich freue mich auf ganz viele weitere Abenteuer, Spiele und lustige Momente mit dir.</p>
+
+    <p>Vergiss nie: Dein großer Bruder hat dich ganz doll lieb!</p>
+
+    <p>Frohe Weihnachten, kleiner Mann! ❤️</p>
+
+  </div>
+
+  <div class="divider">⭐ ✨ ⭐</div>
+
+  <div class="signature">
+    Dein Jean ❤️
+  </div>
+
+  <div class="bottom">
+    🦌 🎄 🎁 ❄️
+  </div>
+
+</div>
+
+<script>
+// Schneeflocken erzeugen
+const snowSymbols = ["❄", "❅", "❆"];
+
+for (let i = 0; i < 40; i++) {
+  const snow = document.createElement("div");
+
+  snow.className = "snow";
+  snow.textContent =
+    snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (Math.random() * 15 + 10) + "px";
+  snow.style.animationDuration = (Math.random() * 8 + 6) + "s";
+  snow.style.animationDelay = (Math.random() * -10) + "s";
+
+  document.body.appendChild(snow);
+}
+
+// Funkelnde Sterne erzeugen
+for (let i = 0; i < 35; i++) {
+  const star = document.createElement("div");
+
+  star.className = "star";
+  star.textContent = "✦";
+
+  star.style.left = Math.random() * 100 + "vw";
+  star.style.top = Math.random() * 100 + "vh";
+  star.style.fontSize = (Math.random() * 12 + 8) + "px";
+  star.style.animationDelay = Math.random() * 3 + "s";
+
+  document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
